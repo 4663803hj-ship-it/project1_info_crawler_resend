@@ -1,0 +1,19 @@
+[2026-08-20 15:39:40] Critical error parsing TechCrunch: 'cp949' codec can't encode character '\xa0' in position 47: illegal multibyte sequence
+[2026-08-20 15:40:17] Feed parser warning for VentureBeat: <unknown>:2:20: not well-formed (invalid token)
+[2026-08-20 15:40:48] Critical error parsing ScienceDaily AI: 'cp949' codec can't encode character '\u2014' in position 53: illegal multibyte sequence
+[2026-08-20 15:40:49] Feed parser warning for 보안뉴스 (Boannews): <unknown>:2:0: syntax error
+[2026-08-20 15:40:49] Feed parser warning for 연합뉴스 IT: <unknown>:2:0: syntax error
+[2026-08-20 15:40:49] Feed parser warning for 한경 IT: <unknown>:69:50: undefined entity
+[2026-08-20 15:40:49] Feed parser warning for IT동아: <unknown>:6:18: not well-formed (invalid token)
+[2026-08-20 15:44:17] HTTP 404 when loading RSS feed: https://feeds.feedburner.com/venturebeat/SgGo
+[2026-08-20 15:44:18] Feed parser warning for VentureBeat: <unknown>:2:20: not well-formed (invalid token)
+[2026-08-20 15:46:58] HTTP 404 when loading RSS feed: https://www.boannews.com/media/xml/news.xml
+[2026-08-20 15:46:58] Feed parser warning for 보안뉴스 (Boannews): <unknown>:2:0: syntax error
+[2026-08-20 15:46:59] HTTP 404 when loading RSS feed: https://www.yna.co.kr/rss/it-science.xml
+[2026-08-20 15:46:59] Feed parser warning for 연합뉴스 IT: <unknown>:2:0: syntax error
+[2026-08-20 15:46:59] HTTP 403 when loading RSS feed: https://www.hankyung.com/feed/it
+[2026-08-20 15:46:59] Feed parser warning for 한경 IT: <unknown>:69:50: undefined entity
+[2026-08-20 15:46:59] Feed parser warning for IT동아: <unknown>:6:18: not well-formed (invalid token)
+[2026-08-20 15:47:01] HTTP 403 when loading RSS feed: https://www.artificialintelligence-news.com/feed/
+[2026-08-20 15:47:39] HTTP 404 when loading RSS feed: https://www.itworld.co.kr/rss/feed/index.php
+[2026-08-20 15:47:40] Feed parser warning for ITWorld Korea: <unknown>:35:0: undefined entity
